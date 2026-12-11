@@ -1,0 +1,83 @@
+<CTe versao="4.00" xmlns="http://www.portalfiscal.inf.br/cte">
+  <infCte Id="CTe29261288999000000111570010000000071556677889" versao="4.00">
+    <ide>
+      <cUF>29</cUF>
+      <cCT>55667788</cCT>
+      <CFOP>5353</CFOP>
+      <natOp>PRESTACAO DE SERVICO DE TRANSPORTE</natOp>
+      <mod>57</mod>
+      <serie>1</serie>
+      <nCT>7</nCT>
+      <dhEmi>2026-12-08T11:20:00-03:00</dhEmi>
+      <tpImp>1</tpImp>
+      <tpEmis>1</tpEmis>
+      <cDV>9</cDV>
+      <tpAmb>2</tpAmb>
+      <tpCTe>0</tpCTe>
+      <procEmi>0</procEmi>
+      <verProc>1.0</verProc>
+      <cMunEnv>2927408</cMunEnv>
+      <xMunEnv>SALVADOR</xMunEnv>
+      <UFEnv>BA</UFEnv>
+      <modal>01</modal>
+      <tpServ>0</tpServ>
+      <cMunIni>2927408</cMunIni>
+      <xMunIni>SALVADOR</xMunIni>
+      <UFIni>BA</UFIni>
+      <cMunFim>2910800</cMunFim>
+      <xMunFim>FEIRA DE SANTANA</xMunFim>
+      <UFFim>BA</UFFim>
+      <retira>1</retira>
+      <indIEToma>1</indIEToma>
+      <toma3>
+        <toma>3</toma>
+      </toma3>
+    </ide>
+    <emit>
+      <CNPJ>88999000000111</CNPJ>
+      <xNome>Bahia Transportes Rodoviarios LTDA</xNome>
+    </emit>
+    <rem>
+      <CNPJ>99000111000122</CNPJ>
+      <xNome>Cooperativa Remetente BA</xNome>
+    </rem>
+    <dest>
+      <CNPJ>11002233000133</CNPJ>
+      <xNome>Mercado Destino Salvador LTDA</xNome>
+    </dest>
+    <vPrest>
+      <vTPrest>99.90</vTPrest>
+      <vRec>99.90</vRec>
+      <Comp>
+        <xNome>FRETE</xNome>
+        <vComp>99.90</vComp>
+      </Comp>
+    </vPrest>
+    <imp>
+      <ICMS>
+        <ICMS00>
+          <CST>00</CST>
+          <vBC>99.90</vBC>
+          <pICMS>12.00</pICMS>
+          <vICMS>11.99</vICMS>
+        </ICMS00>
+      </ICMS>
+    </imp>
+    <infCTeNorm>
+      <infCarga>
+        <vCarga>500.00</vCarga>
+        <proPred>ALIMENTOS</proPred>
+        <infQ>
+          <cUnid>01</cUnid>
+          <tpMed>KG</tpMed>
+          <qCarga>200.00</qCarga>
+        </infQ>
+      </infCarga>
+      <infModal versaoModal="4.00">
+        <rodo>
+          <RNTRC>55667788</RNTRC>
+        </rodo>
+      </infModal>
+    </infCTeNorm>
+  </infCte>
+</CTe>
