@@ -1,0 +1,31 @@
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe29260855666777000188550010000000091998877661" versao="4.00">
+      <ide>
+        <nNF>9</nNF>
+        <serie>1</serie>
+        <dhEmi>2026-08-15T08:20:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>55666777000188</CNPJ>
+        <xNome>Comércio Exemplo BA LTDA</xNome>
+      </emit>
+      <dest>
+        <CPF>33344455566</CPF>
+        <xNome>Cliente Seis Exemplo</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <xProd>Produto Único BA</xProd>
+          <vProd>999.99</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>999.99</vProd>
+          <vNF>999.99</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>
