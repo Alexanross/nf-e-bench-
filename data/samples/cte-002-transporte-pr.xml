@@ -1,0 +1,87 @@
+<CTe versao="4.00" xmlns="http://www.portalfiscal.inf.br/cte">
+  <infCte Id="CTe41261144555666000177570010000000451876543213" versao="4.00">
+    <ide>
+      <cUF>41</cUF>
+      <cCT>87654321</cCT>
+      <CFOP>5353</CFOP>
+      <natOp>PRESTACAO DE SERVICO DE TRANSPORTE</natOp>
+      <mod>57</mod>
+      <serie>1</serie>
+      <nCT>45</nCT>
+      <dhEmi>2026-11-12T15:45:00-03:00</dhEmi>
+      <tpImp>1</tpImp>
+      <tpEmis>1</tpEmis>
+      <cDV>3</cDV>
+      <tpAmb>2</tpAmb>
+      <tpCTe>0</tpCTe>
+      <procEmi>0</procEmi>
+      <verProc>1.0</verProc>
+      <cMunEnv>4106902</cMunEnv>
+      <xMunEnv>CURITIBA</xMunEnv>
+      <UFEnv>PR</UFEnv>
+      <modal>01</modal>
+      <tpServ>0</tpServ>
+      <cMunIni>4106902</cMunIni>
+      <xMunIni>CURITIBA</xMunIni>
+      <UFIni>PR</UFIni>
+      <cMunFim>4113700</cMunFim>
+      <xMunFim>LONDRINA</xMunFim>
+      <UFFim>PR</UFFim>
+      <retira>1</retira>
+      <indIEToma>9</indIEToma>
+      <toma3>
+        <toma>0</toma>
+      </toma3>
+    </ide>
+    <emit>
+      <CNPJ>44555666000177</CNPJ>
+      <xNome>Transportes Parana Rodo LTDA</xNome>
+    </emit>
+    <rem>
+      <CPF>12345678901</CPF>
+      <xNome>Joao Remetente da Silva</xNome>
+    </rem>
+    <dest>
+      <CNPJ>55666777000188</CNPJ>
+      <xNome>Comercio Destino Curitiba LTDA</xNome>
+    </dest>
+    <vPrest>
+      <vTPrest>420.50</vTPrest>
+      <vRec>420.50</vRec>
+      <Comp>
+        <xNome>FRETE</xNome>
+        <vComp>380.50</vComp>
+      </Comp>
+      <Comp>
+        <xNome>SEGURO</xNome>
+        <vComp>40.00</vComp>
+      </Comp>
+    </vPrest>
+    <imp>
+      <ICMS>
+        <ICMS00>
+          <CST>00</CST>
+          <vBC>420.50</vBC>
+          <pICMS>12.00</pICMS>
+          <vICMS>50.46</vICMS>
+        </ICMS00>
+      </ICMS>
+    </imp>
+    <infCTeNorm>
+      <infCarga>
+        <vCarga>3200.00</vCarga>
+        <proPred>MOVEIS</proPred>
+        <infQ>
+          <cUnid>01</cUnid>
+          <tpMed>KG</tpMed>
+          <qCarga>850.00</qCarga>
+        </infQ>
+      </infCarga>
+      <infModal versaoModal="4.00">
+        <rodo>
+          <RNTRC>87654321</RNTRC>
+        </rodo>
+      </infModal>
+    </infCTeNorm>
+  </infCte>
+</CTe>
