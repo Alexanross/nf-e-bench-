@@ -1,0 +1,87 @@
+<CTe versao="4.00" xmlns="http://www.portalfiscal.inf.br/cte">
+  <infCte Id="CTe35261111222333000144570010000001231123456785" versao="4.00">
+    <ide>
+      <cUF>35</cUF>
+      <cCT>12345678</cCT>
+      <CFOP>5353</CFOP>
+      <natOp>PRESTACAO DE SERVICO DE TRANSPORTE</natOp>
+      <mod>57</mod>
+      <serie>1</serie>
+      <nCT>123</nCT>
+      <dhEmi>2026-11-05T08:30:00-03:00</dhEmi>
+      <tpImp>1</tpImp>
+      <tpEmis>1</tpEmis>
+      <cDV>5</cDV>
+      <tpAmb>2</tpAmb>
+      <tpCTe>0</tpCTe>
+      <procEmi>0</procEmi>
+      <verProc>1.0</verProc>
+      <cMunEnv>3550308</cMunEnv>
+      <xMunEnv>SAO PAULO</xMunEnv>
+      <UFEnv>SP</UFEnv>
+      <modal>01</modal>
+      <tpServ>0</tpServ>
+      <cMunIni>3550308</cMunIni>
+      <xMunIni>SAO PAULO</xMunIni>
+      <UFIni>SP</UFIni>
+      <cMunFim>3304557</cMunFim>
+      <xMunFim>RIO DE JANEIRO</xMunFim>
+      <UFFim>RJ</UFFim>
+      <retira>1</retira>
+      <indIEToma>1</indIEToma>
+      <toma3>
+        <toma>0</toma>
+      </toma3>
+    </ide>
+    <emit>
+      <CNPJ>11222333000144</CNPJ>
+      <xNome>Transportadora Exemplo SP LTDA</xNome>
+    </emit>
+    <rem>
+      <CNPJ>22333444000155</CNPJ>
+      <xNome>Industria Remetente SP S.A.</xNome>
+    </rem>
+    <dest>
+      <CNPJ>33444555000166</CNPJ>
+      <xNome>Distribuidora Destino RJ LTDA</xNome>
+    </dest>
+    <vPrest>
+      <vTPrest>850.00</vTPrest>
+      <vRec>850.00</vRec>
+      <Comp>
+        <xNome>FRETE</xNome>
+        <vComp>700.00</vComp>
+      </Comp>
+      <Comp>
+        <xNome>PEDAGIO</xNome>
+        <vComp>150.00</vComp>
+      </Comp>
+    </vPrest>
+    <imp>
+      <ICMS>
+        <ICMS00>
+          <CST>00</CST>
+          <vBC>850.00</vBC>
+          <pICMS>12.00</pICMS>
+          <vICMS>102.00</vICMS>
+        </ICMS00>
+      </ICMS>
+    </imp>
+    <infCTeNorm>
+      <infCarga>
+        <vCarga>12500.00</vCarga>
+        <proPred>ELETRODOMESTICOS</proPred>
+        <infQ>
+          <cUnid>01</cUnid>
+          <tpMed>KG</tpMed>
+          <qCarga>1200.00</qCarga>
+        </infQ>
+      </infCarga>
+      <infModal versaoModal="4.00">
+        <rodo>
+          <RNTRC>12345678</RNTRC>
+        </rodo>
+      </infModal>
+    </infCTeNorm>
+  </infCte>
+</CTe>
