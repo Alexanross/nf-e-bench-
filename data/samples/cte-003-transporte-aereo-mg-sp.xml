@@ -1,0 +1,88 @@
+<CTe versao="4.00" xmlns="http://www.portalfiscal.inf.br/cte">
+  <infCte Id="CTe31261266777888000199570020000010001112233447" versao="4.00">
+    <ide>
+      <cUF>31</cUF>
+      <cCT>11223344</cCT>
+      <CFOP>5353</CFOP>
+      <natOp>PRESTACAO DE SERVICO DE TRANSPORTE</natOp>
+      <mod>57</mod>
+      <serie>2</serie>
+      <nCT>1000</nCT>
+      <dhEmi>2026-12-02T09:00:00-03:00</dhEmi>
+      <tpImp>1</tpImp>
+      <tpEmis>1</tpEmis>
+      <cDV>7</cDV>
+      <tpAmb>2</tpAmb>
+      <tpCTe>0</tpCTe>
+      <procEmi>0</procEmi>
+      <verProc>1.0</verProc>
+      <cMunEnv>3106200</cMunEnv>
+      <xMunEnv>BELO HORIZONTE</xMunEnv>
+      <UFEnv>MG</UFEnv>
+      <modal>02</modal>
+      <tpServ>0</tpServ>
+      <cMunIni>3106200</cMunIni>
+      <xMunIni>BELO HORIZONTE</xMunIni>
+      <UFIni>MG</UFIni>
+      <cMunFim>3550308</cMunFim>
+      <xMunFim>SAO PAULO</xMunFim>
+      <UFFim>SP</UFFim>
+      <retira>1</retira>
+      <indIEToma>1</indIEToma>
+      <toma3>
+        <toma>3</toma>
+      </toma3>
+    </ide>
+    <emit>
+      <CNPJ>66777888000199</CNPJ>
+      <xNome>Aerea Cargas Brasil LTDA</xNome>
+    </emit>
+    <rem>
+      <CNPJ>77888999000100</CNPJ>
+      <xNome>Fabrica Remetente BH LTDA</xNome>
+    </rem>
+    <dest>
+      <CPF>98765432100</CPF>
+      <xNome>Maria Destinataria Souza</xNome>
+    </dest>
+    <vPrest>
+      <vTPrest>1250.75</vTPrest>
+      <vRec>1250.75</vRec>
+      <Comp>
+        <xNome>FRETE</xNome>
+        <vComp>1100.75</vComp>
+      </Comp>
+      <Comp>
+        <xNome>TAXA EMBARQUE</xNome>
+        <vComp>150.00</vComp>
+      </Comp>
+    </vPrest>
+    <imp>
+      <ICMS>
+        <ICMS00>
+          <CST>00</CST>
+          <vBC>1250.75</vBC>
+          <pICMS>12.00</pICMS>
+          <vICMS>150.09</vICMS>
+        </ICMS00>
+      </ICMS>
+    </imp>
+    <infCTeNorm>
+      <infCarga>
+        <vCarga>8900.00</vCarga>
+        <proPred>ELETRONICOS</proPred>
+        <infQ>
+          <cUnid>01</cUnid>
+          <tpMed>KG</tpMed>
+          <qCarga>45.00</qCarga>
+        </infQ>
+      </infCarga>
+      <infModal versaoModal="4.00">
+        <aereo>
+          <nMinu>123456</nMinu>
+          <nOCA>789</nOCA>
+        </aereo>
+      </infModal>
+    </infCTeNorm>
+  </infCte>
+</CTe>
