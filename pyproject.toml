@@ -12,10 +12,15 @@ license = {text = "MIT"}
 dependencies = []
 
 [project.optional-dependencies]
-# parsers de terceiros — instale conforme for adicionando adapters
+# parsers de terceiros — versões mínimas investigadas na Fase 1
+# (só documentação, por verificar por execução):
+# - pynfe 0.6.5 (PyPI, fev. 2026)
+# - nfelib 3.4.0 (PyPI)
+# - erpbrasil.edoc 3.3.3 (PyPI, 18 nov. 2026)
 parsers = [
-  # "pynfe",
-  # "nfelib",
+  "pynfe>=0.6.5",
+  "nfelib>=3.4.0",
+  "erpbrasil.edoc>=3.3.3",
 ]
 
 [tool.setuptools.packages.find]
