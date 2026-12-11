@@ -1,0 +1,102 @@
+[
+  {
+    "data": "2026-12-10T23:53:05+00:00",
+    "n_resultados": 72,
+    "amostras": [
+      "cte-001-transporte-sp-rj.xml",
+      "cte-002-transporte-pr.xml",
+      "cte-003-transporte-aereo-mg-sp.xml",
+      "cte-004-transporte-ba.xml",
+      "nfce-001-varejo-sp.xml",
+      "nfce-002-varejo-rj.xml",
+      "nfce-003-varejo-pr.xml",
+      "nfce-004-varejo-rs.xml",
+      "nfe-001-venda-sp.xml",
+      "nfe-002-venda-rj.xml",
+      "nfe-003-venda-mg.xml",
+      "nfe-004-venda-pr.xml",
+      "nfe-005-servico-sp.xml",
+      "nfe-006-venda-ba.xml",
+      "nfe-007-venda-rs.xml",
+      "nfe-008-venda-pe.xml",
+      "nfe-009-venda-go.xml",
+      "nfe-010-venda-sc.xml"
+    ],
+    "por_parser": {
+      "manual-xml (baseline)": {
+        "total": 18,
+        "ok": 18,
+        "acuracia_media": 1.0,
+        "tempo_mediano_ms": 0.11886799995863839
+      },
+      "nfelib": {
+        "total": 18,
+        "ok": 18,
+        "acuracia_media": 1.0,
+        "tempo_mediano_ms": 13.227703499978816
+      },
+      "python-nfe (PyNFe)": {
+        "total": 18,
+        "ok": 0,
+        "acuracia_media": 0.0,
+        "tempo_mediano_ms": 0.0008314998467540136
+      },
+      "erpbrasil.edoc": {
+        "total": 18,
+        "ok": 0,
+        "acuracia_media": 0.0,
+        "tempo_mediano_ms": 0.0006509999366244301
+      }
+    }
+  },
+  {
+    "data": "2026-12-10T23:53:05+00:00",
+    "n_resultados": 72,
+    "amostras": [
+      "cte-001-transporte-sp-rj.xml",
+      "cte-002-transporte-pr.xml",
+      "cte-003-transporte-aereo-mg-sp.xml",
+      "cte-004-transporte-ba.xml",
+      "nfce-001-varejo-sp.xml",
+      "nfce-002-varejo-rj.xml",
+      "nfce-003-varejo-pr.xml",
+      "nfce-004-varejo-rs.xml",
+      "nfe-001-venda-sp.xml",
+      "nfe-002-venda-rj.xml",
+      "nfe-003-venda-mg.xml",
+      "nfe-004-venda-pr.xml",
+      "nfe-005-servico-sp.xml",
+      "nfe-006-venda-ba.xml",
+      "nfe-007-venda-rs.xml",
+      "nfe-008-venda-pe.xml",
+      "nfe-009-venda-go.xml",
+      "nfe-010-venda-sc.xml"
+    ],
+    "por_parser": {
+      "manual-xml (baseline)": {
+        "total": 18,
+        "ok": 18,
+        "acuracia_media": 1.0,
+        "tempo_mediano_ms": 0.11886799995863839
+      },
+      "nfelib": {
+        "total": 18,
+        "ok": 18,
+        "acuracia_media": 1.0,
+        "tempo_mediano_ms": 13.227703499978816
+      },
+      "python-nfe (PyNFe)": {
+        "total": 18,
+        "ok": 0,
+        "acuracia_media": 0.0,
+        "tempo_mediano_ms": 0.0008314998467540136
+      },
+      "erpbrasil.edoc": {
+        "total": 18,
+        "ok": 0,
+        "acuracia_media": 0.0,
+        "tempo_mediano_ms": 0.0006509999366244301
+      }
+    }
+  }
+]
