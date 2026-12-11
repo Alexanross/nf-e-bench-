@@ -1,0 +1,59 @@
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe33261124680135000146650010000002501135724686" versao="4.00">
+      <ide>
+        <cUF>33</cUF>
+        <cNF>13572468</cNF>
+        <natOp>VENDA AO CONSUMIDOR</natOp>
+        <mod>65</mod>
+        <serie>1</serie>
+        <nNF>250</nNF>
+        <dhEmi>2026-11-21T18:40:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+        <idDest>1</idDest>
+        <cMunFG>3304557</cMunFG>
+        <tpImp>4</tpImp>
+        <tpEmis>1</tpEmis>
+        <cDV>6</cDV>
+        <tpAmb>2</tpAmb>
+        <finNFe>1</finNFe>
+        <indFinal>1</indFinal>
+        <indPres>1</indPres>
+        <procEmi>0</procEmi>
+        <verProc>1.0</verProc>
+      </ide>
+      <emit>
+        <CNPJ>24680135000146</CNPJ>
+        <xNome>Mercado Beira Mar RJ LTDA</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <xProd>Refrigerante 2L</xProd>
+          <vProd>9.99</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <xProd>Salgadinho 100g</xProd>
+          <vProd>5.49</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <xProd>Chocolate 90g</xProd>
+          <vProd>7.25</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>22.73</vProd>
+          <vNF>22.73</vNF>
+        </ICMSTot>
+      </total>
+      <infNFeSupl>
+        <qrCode>33261124680135000146650010000002501135724686|2|2|1|22.73</qrCode>
+        <urlChave>https://www.fazenda.rj.gov.br/nfce/qrcode</urlChave>
+      </infNFeSupl>
+    </infNFe>
+  </NFe>
+</nfeProc>
