@@ -98,7 +98,7 @@ têm binding documentado e devolvem um erro legível.
 - [x] [python-nfe](https://github.com/TadaSoftware/PyNFe) — adapter em
   `nfe_bench/parsers/python_nfe.py` (`pip install pynfe>=0.6.5`).
   Atenção: a PyNFe não tem API pública de leitura de XML (ver
-  `docs/ROADMAP-FASE1.md`); o adapter regista esse facto como erro
+  `docs/ROADMAP-FASE1.md`); o adapter registra esse facto como erro
   legível em vez de inventar uma chamada.
 - [x] [nfelib](https://github.com/erpbrasil/nfelib) — adapter real em
   `nfe_bench/parsers/nfelib.py` (`pip install nfelib>=3.4.0`), a
