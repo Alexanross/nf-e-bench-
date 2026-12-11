@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>nfe-bench — Benchmark de parsers NF-e / NFC-e / CT-e</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📊 nfe-bench — Benchmark de parsers</h1>
+    <p>Comparação pública de precisão e velocidade entre parsers de
+    documentos fiscais brasileiros (NF-e, NFC-e e CT-e). Última
+    corrida: <strong>2026-12-10T23:53:05+00:00</strong> — 18
+    amostras, 4 parsers, 72 medições.</p>
+
+    <h2>Acurácia média por parser (corrida atual)</h2>
+    <svg width="560" height="138" role="img" aria-label="Gráfico de barras">
+<text x="0" y="25" font-size="13">manual-xml (baseline)</text>
+<rect x="200" y="10" width="320" height="22" fill="#0066cc" />
+<text x="528" y="25" font-size="13">100.0%</text>
+<text x="0" y="57" font-size="13">nfelib</text>
+<rect x="200" y="42" width="320" height="22" fill="#0066cc" />
+<text x="528" y="57" font-size="13">100.0%</text>
+<text x="0" y="89" font-size="13">python-nfe (PyNFe)</text>
+<rect x="200" y="74" width="2" height="22" fill="#0066cc" />
+<text x="210" y="89" font-size="13">0.0%</text>
+<text x="0" y="121" font-size="13">erpbrasil.edoc</text>
+<rect x="200" y="106" width="2" height="22" fill="#0066cc" />
+<text x="210" y="121" font-size="13">0.0%</text>
+</svg>
+
+    <h2>Tempo mediano por parser (corrida atual)</h2>
+    <svg width="560" height="138" role="img" aria-label="Gráfico de barras">
+<text x="0" y="25" font-size="13">erpbrasil.edoc</text>
+<rect x="200" y="10" width="2" height="22" fill="#cc6600" />
+<text x="210" y="25" font-size="13">0.00 ms</text>
+<text x="0" y="57" font-size="13">python-nfe (PyNFe)</text>
+<rect x="200" y="42" width="2" height="22" fill="#cc6600" />
+<text x="210" y="57" font-size="13">0.00 ms</text>
+<text x="0" y="89" font-size="13">manual-xml (baseline)</text>
+<rect x="200" y="74" width="3" height="22" fill="#cc6600" />
+<text x="211" y="89" font-size="13">0.12 ms</text>
+<text x="0" y="121" font-size="13">nfelib</text>
+<rect x="200" y="106" width="320" height="22" fill="#cc6600" />
+<text x="528" y="121" font-size="13">13.23 ms</text>
+</svg>
+
+    <h2>Histórico — acurácia média por parser</h2>
+    <p>Histórico com 2 corridas. Cada ponto é a acurácia média de um parser numa corrida.</p>
+    <svg width="640" height="280" role="img" aria-label="Acurácia média por parser ao longo das corridas">
+<line x1="50" y1="260" x2="630" y2="260" stroke="#999" />
+<line x1="50" y1="20" x2="50" y2="260" stroke="#999" />
+<line x1="50" y1="260" x2="630" y2="260" stroke="#eee" />
+<text x="8" y="264" font-size="12">0%</text>
+<line x1="50" y1="140" x2="630" y2="140" stroke="#eee" />
+<text x="8" y="144" font-size="12">50%</text>
+<line x1="50" y1="20" x2="630" y2="20" stroke="#eee" />
+<text x="8" y="24" font-size="12">100%</text>
+<polyline points="50,20 630,20" fill="none" stroke="#0066cc" stroke-width="2" />
+<circle cx="50" cy="20" r="4" fill="#0066cc" />
+<circle cx="630" cy="20" r="4" fill="#0066cc" />
+<text x="630" y="20" font-size="12" text-anchor="end" fill="#0066cc">manual-xml (baseline)</text>
+<polyline points="50,20 630,20" fill="none" stroke="#cc6600" stroke-width="2" />
+<circle cx="50" cy="20" r="4" fill="#cc6600" />
+<circle cx="630" cy="20" r="4" fill="#cc6600" />
+<text x="630" y="38" font-size="12" text-anchor="end" fill="#cc6600">nfelib</text>
+<polyline points="50,260 630,260" fill="none" stroke="#00994d" stroke-width="2" />
+<circle cx="50" cy="260" r="4" fill="#00994d" />
+<circle cx="630" cy="260" r="4" fill="#00994d" />
+<text x="630" y="56" font-size="12" text-anchor="end" fill="#00994d">python-nfe (PyNFe)</text>
+<polyline points="50,260 630,260" fill="none" stroke="#9933cc" stroke-width="2" />
+<circle cx="50" cy="260" r="4" fill="#9933cc" />
+<circle cx="630" cy="260" r="4" fill="#9933cc" />
+<text x="630" y="74" font-size="12" text-anchor="end" fill="#9933cc">erpbrasil.edoc</text>
+<text x="50" y="276" font-size="11" text-anchor="middle">2026-12-10</text>
+<text x="630" y="276" font-size="11" text-anchor="middle">2026-12-10</text>
+</svg>
+
+    <h2>Resultados por tipo de documento</h2>
+    <h2>CT-e</h2>
+<table>
+<tr><th>Parser</th><th>Amostra</th><th>Status</th><th>Tipo</th><th>Acurácia</th><th>Tempo (ms)</th><th>Erros</th></tr>
+<tr><td>erpbrasil.edoc</td><td>cte-001-transporte-sp-rj.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>cte-002-transporte-pr.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>cte-003-transporte-aereo-mg-sp.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>cte-004-transporte-ba.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-001-transporte-sp-rj.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.19</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-002-transporte-pr.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.17</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-003-transporte-aereo-mg-sp.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.19</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-004-transporte-ba.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.17</td><td>-</td></tr>
+<tr><td>nfelib</td><td>cte-001-transporte-sp-rj.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>13.52</td><td>-</td></tr>
+<tr><td>nfelib</td><td>cte-002-transporte-pr.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>12.81</td><td>-</td></tr>
+<tr><td>nfelib</td><td>cte-003-transporte-aereo-mg-sp.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>13.13</td><td>-</td></tr>
+<tr><td>nfelib</td><td>cte-004-transporte-ba.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>13.21</td><td>-</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>cte-001-transporte-sp-rj.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>cte-002-transporte-pr.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>cte-003-transporte-aereo-mg-sp.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>cte-004-transporte-ba.xml</td><td class="error">❌ Erro</td><td>CT-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+</table>
+<h2>NF-e</h2>
+<table>
+<tr><th>Parser</th><th>Amostra</th><th>Status</th><th>Tipo</th><th>Acurácia</th><th>Tempo (ms)</th><th>Erros</th></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-001-venda-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-002-venda-rj.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-003-venda-mg.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-004-venda-pr.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-005-servico-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-006-venda-ba.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.10</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-007-venda-rs.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-008-venda-pe.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.10</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-009-venda-go.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.14</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-010-venda-sc.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-001-venda-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>13.23</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-002-venda-rj.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>14.61</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-003-venda-mg.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>14.56</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-004-venda-pr.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>13.57</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-005-servico-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>12.92</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-006-venda-ba.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>12.65</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-007-venda-rs.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>12.98</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-008-venda-pe.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>12.81</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-009-venda-go.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>13.23</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfe-010-venda-sc.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>13.00</td><td>-</td></tr>
+</table>
+<h2>NFC-e</h2>
+<table>
+<tr><th>Parser</th><th>Amostra</th><th>Status</th><th>Tipo</th><th>Acurácia</th><th>Tempo (ms)</th><th>Erros</th></tr>
+<tr><td>erpbrasil.edoc</td><td>nfce-001-varejo-sp.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfce-002-varejo-rj.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfce-003-varejo-pr.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfce-004-varejo-rs.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-001-varejo-sp.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.13</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-002-varejo-rj.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.13</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-003-varejo-pr.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.13</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-004-varejo-rs.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.14</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfce-001-varejo-sp.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>29.97</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfce-002-varejo-rj.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>26.93</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfce-003-varejo-pr.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>28.00</td><td>-</td></tr>
+<tr><td>nfelib</td><td>nfce-004-varejo-rs.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>28.30</td><td>-</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfce-001-varejo-sp.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfce-002-varejo-rj.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfce-003-varejo-pr.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfce-004-varejo-rs.xml</td><td class="error">❌ Erro</td><td>NFC-e</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+</table>
+<h2>sem tipo</h2>
+<table>
+<tr><th>Parser</th><th>Amostra</th><th>Status</th><th>Tipo</th><th>Acurácia</th><th>Tempo (ms)</th><th>Erros</th></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-001-venda-sp.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-002-venda-rj.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-003-venda-mg.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-004-venda-pr.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-005-servico-sp.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-006-venda-ba.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-007-venda-rs.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-008-venda-pe.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-009-venda-go.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>erpbrasil.edoc</td><td>nfe-010-venda-sc.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>erpbrasil.edoc 3.3.3 não expõe API pública de leitura de XML de NF-e: é uma camada de transmissão e a classe erpbrasil.edoc.nfe.NFe exige TransmissaoSOAP + certificado digital A1 só para ser instanciada (NFe(transmissao, uf, versao, ambiente)). Não há método documentado que extraia os 12 campos-padrão de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-001-venda-sp.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-002-venda-rj.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-003-venda-mg.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-004-venda-pr.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-005-servico-sp.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-006-venda-ba.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-007-venda-rs.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-008-venda-pe.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-009-venda-go.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+<tr><td>python-nfe (PyNFe)</td><td>nfe-010-venda-sc.xml</td><td class="error">❌ Erro</td><td>—</td><td>0.0%</td><td>0.00</td><td>PyNFe 0.6.5 não expõe API pública de leitura de XML de NF-e: SerializacaoXML.importar() levanta Exception(&#x27;Metodo nao implementado&#x27;). A lib é de emissão e transmissão (precisa de certificado A1 para falar com a SEFAZ) e não devolve os 12 campos-padrão a partir de um XML existente. Ver docs/ROADMAP-FASE1.md.</td></tr>
+</table>
+
+    <p class="nota">Gerado por <code>scripts/gerar_site.py</code> a
+    partir de <code>results/results.json</code> e do histórico em
+    <code>results/historico.json</code>. Os gráficos são SVG inline,
+    sem JavaScript nem dependências externas. ⚠️ tipo com símbolo
+    indica que o parser devolveu um tipo de documento diferente do
+    ground truth.</p>
+</body>
+</html>
