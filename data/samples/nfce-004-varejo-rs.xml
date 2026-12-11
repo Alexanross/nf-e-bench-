@@ -1,0 +1,63 @@
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe43261246813579000179650010000009991864297538" versao="4.00">
+      <ide>
+        <cUF>43</cUF>
+        <cNF>86429753</cNF>
+        <natOp>VENDA AO CONSUMIDOR</natOp>
+        <mod>65</mod>
+        <serie>1</serie>
+        <nNF>999</nNF>
+        <dhEmi>2026-12-05T17:30:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+        <idDest>1</idDest>
+        <cMunFG>4314902</cMunFG>
+        <tpImp>4</tpImp>
+        <tpEmis>1</tpEmis>
+        <cDV>8</cDV>
+        <tpAmb>2</tpAmb>
+        <finNFe>1</finNFe>
+        <indFinal>1</indFinal>
+        <indPres>1</indPres>
+        <procEmi>0</procEmi>
+        <verProc>1.0</verProc>
+      </ide>
+      <emit>
+        <CNPJ>46813579000179</CNPJ>
+        <xNome>Supermercado Gaucho RS LTDA</xNome>
+      </emit>
+      <dest>
+        <CPF>55566677788</CPF>
+        <xNome>Cliente Supermercado</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <xProd>Arroz 5kg</xProd>
+          <vProd>32.90</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <xProd>Feijao 1kg</xProd>
+          <vProd>11.50</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <xProd>Oleo 900ml</xProd>
+          <vProd>9.80</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>54.20</vProd>
+          <vNF>54.20</vNF>
+        </ICMSTot>
+      </total>
+      <infNFeSupl>
+        <qrCode>43261246813579000179650010000009991864297538|2|2|1|54.20</qrCode>
+        <urlChave>https://www.fazenda.rs.gov.br/nfce/qrcode</urlChave>
+      </infNFeSupl>
+    </infNFe>
+  </NFe>
+</nfeProc>
