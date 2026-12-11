@@ -1,0 +1,57 @@
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261113579246000135650010000001001246813574" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <cNF>24681357</cNF>
+        <natOp>VENDA AO CONSUMIDOR</natOp>
+        <mod>65</mod>
+        <serie>1</serie>
+        <nNF>100</nNF>
+        <dhEmi>2026-11-20T10:05:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+        <idDest>1</idDest>
+        <cMunFG>3550308</cMunFG>
+        <tpImp>4</tpImp>
+        <tpEmis>1</tpEmis>
+        <cDV>4</cDV>
+        <tpAmb>2</tpAmb>
+        <finNFe>1</finNFe>
+        <indFinal>1</indFinal>
+        <indPres>1</indPres>
+        <procEmi>0</procEmi>
+        <verProc>1.0</verProc>
+      </ide>
+      <emit>
+        <CNPJ>13579246000135</CNPJ>
+        <xNome>Padaria Pao Dourado LTDA</xNome>
+      </emit>
+      <dest>
+        <CPF>12345678901</CPF>
+        <xNome>Cliente Balcao</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <xProd>Pao Frances Kg</xProd>
+          <vProd>12.50</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <xProd>Leite Integral 1L</xProd>
+          <vProd>8.90</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>21.40</vProd>
+          <vNF>21.40</vNF>
+        </ICMSTot>
+      </total>
+      <infNFeSupl>
+        <qrCode>35261113579246000135650010000001001246813574|2|2|1|21.40</qrCode>
+        <urlChave>https://www.fazenda.sp.gov.br/nfce/qrcode</urlChave>
+      </infNFeSupl>
+    </infNFe>
+  </NFe>
+</nfeProc>
