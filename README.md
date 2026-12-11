@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Licença](https://img.shields.io/badge/licença-MIT-green)
 
-![Preview do dashboard](docs/dashboard-preview.png)
+🔗 **[Ver o dashboard ao vivo](https://alexanross.github.io/nf-e-bench-/site/)** — acurácia e tempo por parser, histórico de corridas e resultados por tipo de documento.
 
 ## Por que existe?
 
@@ -98,7 +98,7 @@ têm binding documentado e devolvem um erro legível.
 - [x] [python-nfe](https://github.com/TadaSoftware/PyNFe) — adapter em
   `nfe_bench/parsers/python_nfe.py` (`pip install pynfe>=0.6.5`).
   Atenção: a PyNFe não tem API pública de leitura de XML (ver
-  `docs/ROADMAP-FASE1.md`); o adapter registra esse facto como erro
+  `docs/ROADMAP-FASE1.md`); o adapter regista esse facto como erro
   legível em vez de inventar uma chamada.
 - [x] [nfelib](https://github.com/erpbrasil/nfelib) — adapter real em
   `nfe_bench/parsers/nfelib.py` (`pip install nfelib>=3.4.0`), a
