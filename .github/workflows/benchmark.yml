@@ -31,7 +31,10 @@ jobs:
         run: python -m nfe_bench.runner
 
       - name: Gera o relatório
-        run: python scripts/generate_report.py
+        run: python scripts/gerar_relatorio.py
+
+      - name: Gera o site estático
+        run: python scripts/gerar_site.py
 
       - name: Envia resultados como artifact
         uses: actions/upload-artifact@v4
@@ -43,6 +46,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results/
-          git diff --cached --quiet || git commit -m "chore: atualiza resultados do benchmark [skip ci]"
+          git add results/ docs/site/
+          git diff --cached --quiet || git commit -m "chore: atualiza resultados do benchmark e site [skip ci]"
           git push
