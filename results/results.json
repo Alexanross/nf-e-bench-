@@ -7,7 +7,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.19038599999987582,
+    "elapsed_ms": 0.07846800002653254,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -19,7 +19,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.16857500000355685,
+    "elapsed_ms": 0.06869300000289513,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -31,7 +31,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.15797499999337106,
+    "elapsed_ms": 0.06754200001068966,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -43,7 +43,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.16045000000985965,
+    "elapsed_ms": 0.06949499999109321,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -55,7 +55,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.11550499999657404,
+    "elapsed_ms": 0.052129000010836535,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -67,7 +67,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.11359200000526926,
+    "elapsed_ms": 0.04976499999997941,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -79,7 +79,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.10984499999722175,
+    "elapsed_ms": 0.04796199999645978,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -91,7 +91,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.1142929999957687,
+    "elapsed_ms": 0.05118799998626855,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -103,7 +103,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.0799389999883715,
+    "elapsed_ms": 0.03484199999093107,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -115,7 +115,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.08633000000202173,
+    "elapsed_ms": 0.037836999979390384,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -127,7 +127,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.09136099998841019,
+    "elapsed_ms": 0.03960899999810863,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -139,7 +139,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.10024700000599296,
+    "elapsed_ms": 0.042463999989195145,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -151,7 +151,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.08606000000099812,
+    "elapsed_ms": 0.03666599999974096,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -163,7 +163,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.08925699999906556,
+    "elapsed_ms": 0.03491199998961747,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -175,7 +175,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.09072899999296169,
+    "elapsed_ms": 0.0386480000145184,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -187,7 +187,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.0880740000042124,
+    "elapsed_ms": 0.037265999992541765,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -199,7 +199,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.09494699999379463,
+    "elapsed_ms": 0.04224400001362483,
     "missing_fields": [],
     "wrong_fields": []
   },
@@ -211,7 +211,7 @@
     "ok": true,
     "error": null,
     "accuracy": 1.0,
-    "elapsed_ms": 0.0935449999985849,
+    "elapsed_ms": 0.03903900000068461,
     "missing_fields": [],
     "wrong_fields": []
   }

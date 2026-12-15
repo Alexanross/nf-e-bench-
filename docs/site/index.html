@@ -9,7 +9,7 @@
     <h1>📊 nfe-bench — Benchmark de parsers</h1>
     <p>Comparação pública de precisão e velocidade entre parsers de
     documentos fiscais brasileiros (NF-e, NFC-e e CT-e). Última
-    corrida: <strong>2026-12-13T17:40:40+00:00</strong> — 18
+    corrida: <strong>2026-12-15T09:57:17+00:00</strong> — 18
     amostras, 1 parsers, 18 medições.</p>
 
     <h2>Acurácia média por parser (corrida atual)</h2>
@@ -23,11 +23,11 @@
     <svg width="560" height="42" role="img" aria-label="Gráfico de barras">
 <text x="0" y="25" font-size="13">manual-xml (baseline)</text>
 <rect x="200" y="10" width="320" height="22" fill="#cc6600" />
-<text x="528" y="25" font-size="13">0.10 ms</text>
+<text x="528" y="25" font-size="13">0.04 ms</text>
 </svg>
 
     <h2>Histórico — acurácia média por parser</h2>
-    <p>Histórico com 3 corridas. Cada ponto é a acurácia média de um parser numa corrida.</p>
+    <p>Histórico com 4 corridas. Cada ponto é a acurácia média de um parser numa corrida.</p>
     <svg width="640" height="280" role="img" aria-label="Acurácia média por parser ao longo das corridas">
 <line x1="50" y1="260" x2="630" y2="260" stroke="#999" />
 <line x1="50" y1="20" x2="50" y2="260" stroke="#999" />
@@ -37,58 +37,60 @@
 <text x="8" y="144" font-size="12">50%</text>
 <line x1="50" y1="20" x2="630" y2="20" stroke="#eee" />
 <text x="8" y="24" font-size="12">100%</text>
-<polyline points="50,20 340,20 630,20" fill="none" stroke="#0066cc" stroke-width="2" />
+<polyline points="50,20 243,20 437,20 630,20" fill="none" stroke="#0066cc" stroke-width="2" />
 <circle cx="50" cy="20" r="4" fill="#0066cc" />
-<circle cx="340" cy="20" r="4" fill="#0066cc" />
+<circle cx="243" cy="20" r="4" fill="#0066cc" />
+<circle cx="437" cy="20" r="4" fill="#0066cc" />
 <circle cx="630" cy="20" r="4" fill="#0066cc" />
 <text x="630" y="20" font-size="12" text-anchor="end" fill="#0066cc">manual-xml (baseline)</text>
-<polyline points="50,20 340,20" fill="none" stroke="#cc6600" stroke-width="2" />
+<polyline points="50,20 243,20" fill="none" stroke="#cc6600" stroke-width="2" />
 <circle cx="50" cy="20" r="4" fill="#cc6600" />
-<circle cx="340" cy="20" r="4" fill="#cc6600" />
+<circle cx="243" cy="20" r="4" fill="#cc6600" />
 <text x="630" y="38" font-size="12" text-anchor="end" fill="#cc6600">nfelib</text>
-<polyline points="50,260 340,260" fill="none" stroke="#00994d" stroke-width="2" />
+<polyline points="50,260 243,260" fill="none" stroke="#00994d" stroke-width="2" />
 <circle cx="50" cy="260" r="4" fill="#00994d" />
-<circle cx="340" cy="260" r="4" fill="#00994d" />
+<circle cx="243" cy="260" r="4" fill="#00994d" />
 <text x="630" y="56" font-size="12" text-anchor="end" fill="#00994d">python-nfe (PyNFe)</text>
-<polyline points="50,260 340,260" fill="none" stroke="#9933cc" stroke-width="2" />
+<polyline points="50,260 243,260" fill="none" stroke="#9933cc" stroke-width="2" />
 <circle cx="50" cy="260" r="4" fill="#9933cc" />
-<circle cx="340" cy="260" r="4" fill="#9933cc" />
+<circle cx="243" cy="260" r="4" fill="#9933cc" />
 <text x="630" y="74" font-size="12" text-anchor="end" fill="#9933cc">erpbrasil.edoc</text>
 <text x="50" y="276" font-size="11" text-anchor="middle">2026-12-10</text>
-<text x="340" y="276" font-size="11" text-anchor="middle">2026-12-10</text>
-<text x="630" y="276" font-size="11" text-anchor="middle">2026-12-13</text>
+<text x="243" y="276" font-size="11" text-anchor="middle">2026-12-10</text>
+<text x="437" y="276" font-size="11" text-anchor="middle">2026-12-13</text>
+<text x="630" y="276" font-size="11" text-anchor="middle">2026-12-15</text>
 </svg>
 
     <h2>Resultados por tipo de documento</h2>
     <h2>CT-e</h2>
 <table>
 <tr><th>Parser</th><th>Amostra</th><th>Status</th><th>Tipo</th><th>Acurácia</th><th>Tempo (ms)</th><th>Erros</th></tr>
-<tr><td>manual-xml (baseline)</td><td>cte-001-transporte-sp-rj.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.19</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>cte-002-transporte-pr.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.17</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>cte-003-transporte-aereo-mg-sp.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.16</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>cte-004-transporte-ba.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.16</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-001-transporte-sp-rj.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.08</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-002-transporte-pr.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.07</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-003-transporte-aereo-mg-sp.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.07</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>cte-004-transporte-ba.xml</td><td class="ok">✅ OK</td><td>CT-e</td><td>100.0%</td><td>0.07</td><td>-</td></tr>
 </table>
 <h2>NF-e</h2>
 <table>
 <tr><th>Parser</th><th>Amostra</th><th>Status</th><th>Tipo</th><th>Acurácia</th><th>Tempo (ms)</th><th>Erros</th></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-001-venda-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.08</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-002-venda-rj.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-003-venda-mg.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-004-venda-pr.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.10</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-005-servico-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-006-venda-ba.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-007-venda-rs.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-008-venda-pe.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-009-venda-go.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfe-010-venda-sc.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.09</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-001-venda-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.03</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-002-venda-rj.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-003-venda-mg.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-004-venda-pr.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-005-servico-sp.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-006-venda-ba.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.03</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-007-venda-rs.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-008-venda-pe.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-009-venda-go.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfe-010-venda-sc.xml</td><td class="ok">✅ OK</td><td>NF-e</td><td>100.0%</td><td>0.04</td><td>-</td></tr>
 </table>
 <h2>NFC-e</h2>
 <table>
 <tr><th>Parser</th><th>Amostra</th><th>Status</th><th>Tipo</th><th>Acurácia</th><th>Tempo (ms)</th><th>Erros</th></tr>
-<tr><td>manual-xml (baseline)</td><td>nfce-001-varejo-sp.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.12</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfce-002-varejo-rj.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfce-003-varejo-pr.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
-<tr><td>manual-xml (baseline)</td><td>nfce-004-varejo-rs.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.11</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-001-varejo-sp.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.05</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-002-varejo-rj.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.05</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-003-varejo-pr.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.05</td><td>-</td></tr>
+<tr><td>manual-xml (baseline)</td><td>nfce-004-varejo-rs.xml</td><td class="ok">✅ OK</td><td>NFC-e</td><td>100.0%</td><td>0.05</td><td>-</td></tr>
 </table>
 
     <p class="nota">Gerado por <code>scripts/gerar_site.py</code> a
